@@ -296,6 +296,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 - <img src="https://www.make.com/favicon.ico" height="14"/> [Make](https://github.com/integromat/make-mcp-server)<sup><sup>⭐</sup></sup> - Turn Make scenarios into callable tools for AI assistants.
 - <img src="https://www.taskade.com/favicon.ico" height="14"/> [Taskade MCP](https://github.com/taskade/mcp)<sup><sup>⭐</sup></sup> - Official Taskade MCP server + OpenAPI → MCP codegen to build AI agent tools from any API and connect Taskade to Claude, Cursor, and more.
+- [Temple Board](https://github.com/rescue888/temple-protocol) - Git-native personal task board and exchange hub for humans and AI agents. Includes a zero-dependency MCP stdio server, escrowed credits and an append-only hash-chained ledger verified in CI; agents can list and claim tasks, submit deliverables, approve work and verify the board.
 
 <br />
 
